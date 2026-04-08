@@ -60,6 +60,21 @@ initializePackageRoot();
  * @returns The package root directory path, or null if not found
  */
 export const findPackageRoot = (startPath?: string): string | null => {
+  const explicitPackageRoot = process.env.MCPHUB_PACKAGE_ROOT;
+  if (explicitPackageRoot) {
+    const explicitPackageJsonPath = path.join(explicitPackageRoot, 'package.json');
+    if (fs.existsSync(explicitPackageJsonPath)) {
+      try {
+        const pkg = JSON.parse(fs.readFileSync(explicitPackageJsonPath, 'utf8'));
+        if (pkg.name === 'mcphub' || pkg.name === '@samanhappy/mcphub') {
+          return explicitPackageRoot;
+        }
+      } catch {
+        // Fall back to normal package root discovery when parsing fails
+      }
+    }
+  }
+
   // Return cached value if available and no specific start path is requested
   if (cachedPackageRoot !== undefined && !startPath) {
     return cachedPackageRoot;

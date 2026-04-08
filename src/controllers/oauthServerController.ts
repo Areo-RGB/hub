@@ -5,7 +5,7 @@ import {
   handleAuthenticateRequest,
 } from '../services/oauthServerService.js';
 import { findOAuthClientById } from '../models/OAuth.js';
-import { loadSettings } from '../config/index.js';
+import config, { loadSettings } from '../config/index.js';
 import OAuth2Server from '@node-oauth/oauth2-server';
 import jwt from 'jsonwebtoken';
 import { JWT_SECRET } from '../config/jwt.js';
@@ -238,9 +238,10 @@ export const getAuthorize = async (req: Request, res: Response): Promise<void> =
     }
 
     if (!user) {
-      // Redirect to login page with return URL
+      // Redirect to login page with return URL (match SPA mount: BASE_PATH)
       const returnUrl = encodeURIComponent(req.originalUrl);
-      res.redirect(`/login?returnUrl=${returnUrl}`);
+      const pathPrefix = (config.basePath || '').replace(/\/$/, '');
+      res.redirect(`${pathPrefix}/login?returnUrl=${returnUrl}`);
       return;
     }
 

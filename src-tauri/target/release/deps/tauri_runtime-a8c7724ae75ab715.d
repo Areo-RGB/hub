@@ -1,0 +1,11 @@
+C:\Users\paul\projects\mcphub\src-tauri\target\release\deps\tauri_runtime-a8c7724ae75ab715.d: C:\Users\paul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-runtime-2.10.1\src\lib.rs C:\Users\paul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-runtime-2.10.1\src\dpi.rs C:\Users\paul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-runtime-2.10.1\src\monitor.rs C:\Users\paul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-runtime-2.10.1\src\webview.rs C:\Users\paul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-runtime-2.10.1\src\window.rs
+
+C:\Users\paul\projects\mcphub\src-tauri\target\release\deps\libtauri_runtime-a8c7724ae75ab715.rlib: C:\Users\paul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-runtime-2.10.1\src\lib.rs C:\Users\paul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-runtime-2.10.1\src\dpi.rs C:\Users\paul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-runtime-2.10.1\src\monitor.rs C:\Users\paul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-runtime-2.10.1\src\webview.rs C:\Users\paul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-runtime-2.10.1\src\window.rs
+
+C:\Users\paul\projects\mcphub\src-tauri\target\release\deps\libtauri_runtime-a8c7724ae75ab715.rmeta: C:\Users\paul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-runtime-2.10.1\src\lib.rs C:\Users\paul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-runtime-2.10.1\src\dpi.rs C:\Users\paul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-runtime-2.10.1\src\monitor.rs C:\Users\paul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-runtime-2.10.1\src\webview.rs C:\Users\paul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-runtime-2.10.1\src\window.rs
+
+C:\Users\paul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-runtime-2.10.1\src\lib.rs:
+C:\Users\paul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-runtime-2.10.1\src\dpi.rs:
+C:\Users\paul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-runtime-2.10.1\src\monitor.rs:
+C:\Users\paul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-runtime-2.10.1\src\webview.rs:
+C:\Users\paul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-runtime-2.10.1\src\window.rs:

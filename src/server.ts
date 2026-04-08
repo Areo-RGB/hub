@@ -90,6 +90,9 @@ export class AppServer {
       await initRoutes(this.app);
       console.log('Server initialized successfully');
 
+      // Serve SPA immediately so /login and other UI routes work before MCP init finishes
+      this.findAndServeFrontend();
+
       initUpstreamServers()
         .then(() => {
           console.log('MCP server initialized successfully');
@@ -145,10 +148,6 @@ export class AppServer {
         .catch((error) => {
           console.error('Error initializing MCP server', safeStringify({ error }));
           throw error;
-        })
-        .finally(() => {
-          // Find and serve frontend
-          this.findAndServeFrontend();
         });
     } catch (error) {
       console.error('Error initializing server', safeStringify({ error }));
